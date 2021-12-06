@@ -1,0 +1,1 @@
+Information on the use, configure, and release of the mobile can be found within https://github.com/Team-Stepping-On-Legos/CS530_Project/wiki.
